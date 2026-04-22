@@ -4,7 +4,7 @@ This project implements a flexible shopping cart system in **pure JavaScript (No
 
 ---
 
-## 🚀 Features
+## Features
 
 - Add multiple products to the cart
 - Supports dynamic pricing rules:
@@ -18,7 +18,7 @@ This project implements a flexible shopping cart system in **pure JavaScript (No
 
 ---
 
-## 🧠 Design Approach
+## Design Approach
 
 The cart uses a **rule-based pricing engine**:
 
@@ -32,7 +32,7 @@ The cart uses a **rule-based pricing engine**:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 shopping-cart-exercise-knnthbtst25/
@@ -46,14 +46,14 @@ shopping-cart-exercise-knnthbtst25/
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 - Node.js (v14 or higher recommended)
 - No external libraries or frameworks required
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 Run all scenarios:
 
@@ -63,7 +63,7 @@ node test.js
 
 ---
 
-## 🧪 Test Scenarios
+## Test Scenarios
 
 The following scenarios are implemented and validated:
 
@@ -76,6 +76,6 @@ The following scenarios are implemented and validated:
 
 ---
 
-## 👤 Author
+## Author
 
 GitHub: **knnthbtst25-sketch**
